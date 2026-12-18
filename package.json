@@ -1,0 +1,14 @@
+{
+  "name": "aot-sky-island-3d",
+  "version": "1.0.0",
+  "description": "Interactive 3D Attack on Titan Floating Sky Island built with Three.js, custom GLSL shaders, real Poly Haven blue-sky HDRI, destructible canon walls, and a playable Colossal Titan.",
+  "type": "module",
+  "private": false,
+  "scripts": {
+    "start": "node server.mjs"
+  },
+  "dependencies": {
+    "three": "^0.187.0"
+  },
+  "license": "MIT"
+}
